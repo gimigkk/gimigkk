@@ -1,5 +1,3 @@
-<img src="./header.png" alt="gimigkk" width="100%">
-
 ### hi, i'm gilang
 
 front-end engineer and designer with applied ai skills
