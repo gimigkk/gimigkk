@@ -1,73 +1,25 @@
-### hi, i'm gilang
+### Hi, I'm Gilang!
 
-front-end engineer and designer with applied ai skills
-<br>front end @ [lemma bercerita](https://dilemma-makna.com) · third-year cs @ [ipb university](https://ipb.ac.id)
+Front-end engineer & designer · Applied AI<br>
+Currently @ [Lemma Bercerita](https://dilemma-makna.com) <img src="https://dilemma-makna.com/brand/icon.svg" alt="" width="16" height="16" align="absmiddle"> · third-year CS @ [IPB University](https://ipb.ac.id) <img src="https://www.google.com/s2/favicons?domain=ipb.ac.id&amp;sz=32" alt="" width="16" height="16" align="absmiddle">
 
-[![linkedin](https://img.shields.io/badge/linkedin-0a66c2?style=flat-square)](https://www.linkedin.com/in/gilangmwa) [![email](https://img.shields.io/badge/email-ea4335?style=flat-square&logo=gmail&logoColor=white)](mailto:gilangmwa@gmail.com) ![open to 2027 internships](https://img.shields.io/badge/open%20to%202027%20internships-2ea043?style=flat-square)
+[Email](mailto:gilangmwa@gmail.com) · [LinkedIn](https://www.linkedin.com/in/gilangmwa) · Open to 2027 internships
 
-### things i've built
+#### Currently building
 
-<table>
-<tr>
-<td width="50%" valign="top">
+[**Namirims**](https://namirims.raftfeed.dev/) <img src="https://namirims.raftfeed.dev/favicon.png" alt="" width="16" height="16" align="absmiddle"> is our capstone for a caterer near IPB. I designed and built the landing page in React, redesigned checkout and the kitchen dashboard, and wrote APIs for weekly menus and meal skips.
 
-#### [namirims](https://namirims.raftfeed.dev/)
+I also fine-tuned Qwen3-1.7B on **7,792 examples** to pick up order changes in WhatsApp messages like “min besok pagi aku skip dulu ya”.
 
-ordering and kitchen system for a campus catering business.
+[**My portfolio**](https://www.gimiaw.web.id/) <img src="https://www.gimiaw.web.id/icon.svg" alt="" width="16" height="16" align="absmiddle"> · Try moving your cursor through the ASCII clouds.
 
-the landing page is entirely mine, from design to code. i also designed most of the rest of the front end, and fine-tuned the small model that reads the whatsapp orders. built with my capstone team.
+#### Previous work
 
-![react](https://img.shields.io/badge/react-20232a?style=flat-square&logo=react&logoColor=61dafb) ![tailwind css](https://img.shields.io/badge/tailwind%20css-06b6d4?style=flat-square&logo=tailwindcss&logoColor=white) ![python](https://img.shields.io/badge/python-ffd43b?style=flat-square&logo=python&logoColor=3776ab) ![postgresql](https://img.shields.io/badge/postgresql-4169e1?style=flat-square&logo=postgresql&logoColor=white)
+- [**KRSwitch**](https://github.com/DeatWalls-Azka/KRSwitch-frontend) <img src="https://cdn.simpleicons.org/socketdotio/78818E" alt="" width="16" height="16" align="absmiddle"> · 148 students used it to swap class slots in real time.
+- [**Marbot**](https://github.com/gimigkk/marbot-academic-bot) <img src="https://cdn.simpleicons.org/rust/CE422B" alt="" width="16" height="16" align="absmiddle"> · Turns WhatsApp class announcements into deadline reminders.
+- [**Insectropy**](https://hamgarian.itch.io/insectropy) <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/godot/godot-original.svg" alt="" width="16" height="16" align="absmiddle"> · Our tactical roguelike placed in the top 20 at GameSeed 2026.
 
-</td>
-<td width="50%" valign="middle">
-<a href="https://namirims.raftfeed.dev/"><img src="https://namirims.raftfeed.dev/namirims-katering.jpg" alt="namirims catering landing page artwork" width="100%"></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+#### Tech stack
 
-#### [marbot](https://github.com/gimigkk/marbot-academic-bot)
-
-whatsapp bot that turns class announcements into deadlines and reminders. built with a classmate.
-
-![rust](https://img.shields.io/badge/rust-ce422b?style=flat-square&logo=rust&logoColor=white) ![postgresql](https://img.shields.io/badge/postgresql-4169e1?style=flat-square&logo=postgresql&logoColor=white) ![docker](https://img.shields.io/badge/docker-2496ed?style=flat-square&logo=docker&logoColor=white)
-
-</td>
-<td width="50%" valign="top">
-
-#### [krswitch](https://github.com/DeatWalls-Azka/KRSwitch-frontend)
-
-real-time class swaps, used by 148 students. built with a classmate.
-
-![typescript](https://img.shields.io/badge/typescript-3178c6?style=flat-square&logo=typescript&logoColor=white) ![react](https://img.shields.io/badge/react-20232a?style=flat-square&logo=react&logoColor=61dafb) ![socket.io](https://img.shields.io/badge/socket.io-24292f?style=flat-square&logo=socketdotio&logoColor=white)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### [copm](https://github.com/gimigkk/Center-of-Publication-Media)
-
-the publication board i built for [ieee sb ipb](https://www.linkedin.com/company/53255464).
-
-![next.js](https://img.shields.io/badge/next.js-24292f?style=flat-square&logo=nextdotjs&logoColor=white) ![typescript](https://img.shields.io/badge/typescript-3178c6?style=flat-square&logo=typescript&logoColor=white) ![supabase](https://img.shields.io/badge/supabase-3ecf8e?style=flat-square&logo=supabase&logoColor=1c1c1c)
-
-</td>
-<td width="50%" valign="top">
-
-#### [insectropy](https://hamgarian.itch.io/insectropy)
-
-tactical roguelike, top 20 at gameseed 2026. built with a team of ten.
-
-![godot](https://img.shields.io/badge/godot-478cbf?style=flat-square&logo=godotengine&logoColor=white)
-
-</td>
-</tr>
-</table>
-
-### stack
-
-![typescript](https://img.shields.io/badge/typescript-3178c6?style=flat-square&logo=typescript&logoColor=white) ![react](https://img.shields.io/badge/react-20232a?style=flat-square&logo=react&logoColor=61dafb) ![next.js](https://img.shields.io/badge/next.js-24292f?style=flat-square&logo=nextdotjs&logoColor=white) ![tailwind css](https://img.shields.io/badge/tailwind%20css-06b6d4?style=flat-square&logo=tailwindcss&logoColor=white) ![node.js](https://img.shields.io/badge/node.js-5fa04e?style=flat-square&logo=nodedotjs&logoColor=white)
-<br>
-![rust](https://img.shields.io/badge/rust-ce422b?style=flat-square&logo=rust&logoColor=white) ![python](https://img.shields.io/badge/python-ffd43b?style=flat-square&logo=python&logoColor=3776ab) ![fastapi](https://img.shields.io/badge/fastapi-009688?style=flat-square&logo=fastapi&logoColor=white) ![postgresql](https://img.shields.io/badge/postgresql-4169e1?style=flat-square&logo=postgresql&logoColor=white) ![docker](https://img.shields.io/badge/docker-2496ed?style=flat-square&logo=docker&logoColor=white)
+**Design & frontend** &nbsp;&nbsp; <kbd><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/figma/figma-original.svg" alt="" width="16" height="16" align="absmiddle">&nbsp;Figma</kbd> <kbd><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/typescript/typescript-original.svg" alt="" width="16" height="16" align="absmiddle">&nbsp;TypeScript</kbd> <kbd><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/react/react-original.svg" alt="" width="16" height="16" align="absmiddle">&nbsp;React</kbd> <kbd><img src="https://cdn.simpleicons.org/nextdotjs/737D8B" alt="" width="16" height="16" align="absmiddle">&nbsp;Next.js</kbd> <kbd><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/tailwindcss/tailwindcss-original.svg" alt="" width="16" height="16" align="absmiddle">&nbsp;Tailwind</kbd><br>
+**Backend & AI** &nbsp; <kbd><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nodejs/nodejs-original.svg" alt="" width="16" height="16" align="absmiddle">&nbsp;Node.js</kbd> <kbd><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" alt="" width="16" height="16" align="absmiddle">&nbsp;Python</kbd> <kbd><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postgresql/postgresql-original.svg" alt="" width="16" height="16" align="absmiddle">&nbsp;PostgreSQL</kbd> <kbd><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/pytorch/pytorch-original.svg" alt="" width="16" height="16" align="absmiddle">&nbsp;PyTorch</kbd>
