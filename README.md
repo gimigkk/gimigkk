@@ -3,7 +3,7 @@
 Front-end engineer & designer · Applied AI<br>
 Currently @ [Lemma Bercerita](https://dilemma-makna.com) <img src="https://dilemma-makna.com/brand/icon.svg" alt="" width="16" height="16" align="absmiddle"> · third-year CS @ [IPB University](https://ipb.ac.id) <img src="https://www.google.com/s2/favicons?domain=ipb.ac.id&amp;sz=32" alt="" width="16" height="16" align="absmiddle">
 
-[Email](mailto:gilangmwa@gmail.com) · [LinkedIn](https://www.linkedin.com/in/gilangmwa) · Open to 2027 internships
+[Email](mailto:wafflegilang@gmail.com) < [LinkedIn](https://www.linkedin.com/in/gilangmwa) < Open to 2027 internships!
 
 #### Currently building
 
